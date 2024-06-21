@@ -1,5 +1,3 @@
-# Snippets
-
 ## Format
 
 | Name        | Type        | Description                                                                                              |
